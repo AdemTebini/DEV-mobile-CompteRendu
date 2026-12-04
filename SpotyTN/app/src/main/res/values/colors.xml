@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs de Spoty (même palette que la version Flutter) -->
+    <color name="yellow">#EFB810</color>
+    <color name="yellow_dark">#C99A00</color>
+    <color name="ivory">#F7F3E9</color>
+    <color name="charcoal">#2B2B2B</color>
+    <color name="brown">#6D4C41</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

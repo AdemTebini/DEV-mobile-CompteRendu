@@ -1,0 +1,12 @@
+<resources>
+    <!-- Thème avec barre d'action (nécessaire pour afficher le menu d'options) -->
+    <style name="Theme.SpotyTN" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/yellow</item>
+        <item name="colorPrimaryVariant">@color/yellow_dark</item>
+        <item name="colorOnPrimary">@color/charcoal</item>
+        <item name="colorSecondary">@color/brown</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/ivory</item>
+        <item name="android:statusBarColor">@color/yellow_dark</item>
+    </style>
+</resources>

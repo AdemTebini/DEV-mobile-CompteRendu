@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Image par défaut quand un lieu n'a pas de photo : soleil + montagnes -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <path android:fillColor="#D9C7B8" android:pathData="M0,0h96v96h-96z" />
+    <path android:fillColor="#EFB810" android:pathData="M70,26m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="#6D4C41" android:pathData="M0,80L30,42L52,68L64,54L96,80V96H0Z" />
+    <path android:fillColor="#F7F3E9" android:pathData="M0,88h96v8h-96z" />
+</vector>

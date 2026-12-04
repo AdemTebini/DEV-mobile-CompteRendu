@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menu d'options de l'écran d'accueil -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_add"
+        android:title="Ajouter un lieu"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_favorites"
+        android:title="Mes favoris"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_lieu_du_jour"
+        android:title="Lieu du jour"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_contact"
+        android:title="Nous appeler"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Déconnexion"
+        app:showAsAction="never" />
+</menu>

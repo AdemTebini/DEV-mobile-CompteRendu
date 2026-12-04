@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Popup menu : bouton ⋮ de l'écran Détail -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/item_map"
+        android:title="Voir sur la carte" />
+    <item
+        android:id="@+id/item_share"
+        android:title="Partager" />
+    <item
+        android:id="@+id/item_report"
+        android:title="Signaler par email" />
+</menu>
